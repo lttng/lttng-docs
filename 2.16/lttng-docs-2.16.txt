@@ -77,7 +77,7 @@ include::../common/acknowledgements.txt[]
 [[whats-new]]
 == What's new in LTTng{nbsp}{revision}?
 
-LTTng{nbsp}{revision} bears the name __TODO__, TODO.
+LTTng{nbsp}{revision} bears the name __Question de Perspective__, a stout brewed by https://brasserieayawan.com/[Ayawan] in Val-Morin that the team adopted for its name. It is a thoroughly standard stout: dark and roasty, faithful to the expectations of the style, and remarkable mostly for how unremarkably it conforms to them. An std::stout, if you will. Whether that counts for or against it is, fittingly, a question of perspective.
 
 New features and changes in LTTng{nbsp}{revision}:
 
